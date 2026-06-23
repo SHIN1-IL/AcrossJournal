@@ -6,6 +6,8 @@
   --color-border: #2a3540;
   --color-accent: #4ade80;
   --color-holiday: #fbbf24;
+  --app-text-size: 13px;
+  --cell-opacity: 1;
 
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
